@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <script>document.documentElement.classList.add('js-reveal');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Доставка и оплата — Крыніца Палесся</title>
+  <meta name="description" content="Способы доставки и оплаты изделий фабрики «Крыніца Палесся»: самовывоз, доставка, условия и порядок оформления.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/commerce.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="delivery">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span class="sep">/</span><span class="current">Доставка и оплата</span>
+      </nav>
+    </div>
+
+    <section class="section page-intro">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Заказ и получение</span>
+            <h1 class="display-1">Доставка и оплата</h1>
+            <p class="lead">Удобные способы получения и оплаты изделий. Детали по срокам, стоимости и оформлению уточняйте при согласовании заказа.</p>
+          </div>
+          <a class="btn btn-primary" href="catalog.html">Перейти в каталог</a>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-icon" data-icon="pin"></div>
+            <h3>Самовывоз</h3>
+            <p>Забрать заказ можно по согласованию с фабрикой. Уточните готовность и время получения.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" data-icon="truck"></div>
+            <h3>Доставка</h3>
+            <p>Возможны различные варианты доставки в зависимости от изделия, объёма и региона.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" data-icon="box"></div>
+            <h3>Аккуратная упаковка</h3>
+            <p>Изделия подготавливаются к передаче или отправке с учётом их материала и формы.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" data-icon="shield"></div>
+            <h3>Согласование условий</h3>
+            <p>Для индивидуальных и крупных заказов условия обсуждаются отдельно при оформлении.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Способы получения</span>
+            <h2 class="display-2">Варианты доставки</h2>
+            <p>Выберите удобный способ — менеджер поможет уточнить детали и сроки.</p>
+          </div>
+        </div>
+        <div class="delivery-grid" id="deliveryMethods"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Оплата</span>
+            <h2 class="display-2">Способы оплаты</h2>
+            <p>Доступные варианты оплаты зависят от типа заказа и способа оформления.</p>
+          </div>
+        </div>
+        <div class="payment-grid" id="paymentMethods"></div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">Вопросы</span>
+          <h2 class="display-2 mt-1">Нужна консультация?</h2>
+          <p class="lead mt-2">Если у вас есть вопросы по наличию, срокам изготовления, стоимости доставки или оплате, свяжитесь с нами — подскажем удобный вариант.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="faq.html">Вопросы и ответы</a>
+            <a class="btn btn-outline" href="contacts.html">Контакты</a>
+          </div>
+        </div>
+        <div class="admin-card">
+          <h2 style="font-size:24px">Как оформить заказ</h2>
+          <div class="history-list" style="margin-top:16px">
+            <div class="history-item"><div class="history-year">01</div><p style="margin-top:0">Выберите изделие в каталоге или оставьте заявку на индивидуальный заказ.</p></div>
+            <div class="history-item"><div class="history-year">02</div><p style="margin-top:0">Согласуйте детали: наличие, материалы, сроки, доставку и способ оплаты.</p></div>
+            <div class="history-item"><div class="history-year">03</div><p style="margin-top:0">Подтвердите заказ и выберите удобный способ получения.</p></div>
+            <div class="history-item"><div class="history-year">04</div><p style="margin-top:0">Получите готовое изделие самовывозом или доставкой.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data-products.js"></script>
+  <script src="js/data-content.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/page-delivery.js"></script>
+</body>
+</html>

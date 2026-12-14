@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <script>document.documentElement.classList.add('js-reveal');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход и регистрация — Крыніца Палесся</title>
+  <meta name="description" content="Личный кабинет покупателя фабрики «Крыніца Палесся»: вход, регистрация и восстановление пароля.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/commerce.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="login">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="auth-section">
+      <div class="container auth-page">
+        <div class="auth-layout">
+        <aside class="auth-visual">
+          <div>
+            <span data-logo="52"></span>
+            <h2>Вход в личный кабинет</h2>
+            <p>Отслеживайте заказы, сохраняйте избранное и отправляйте заявки на индивидуальные изделия фабрики «Крыніца Палесся».</p>
+            <div class="auth-perks">
+              <span class="auth-perk"><span data-icon="package"></span>История заказов и их статусы</span>
+              <span class="auth-perk"><span data-icon="heart"></span>Избранные изделия в одном месте</span>
+              <span class="auth-perk"><span data-icon="sparkles"></span>Заявки на изделия под заказ</span>
+            </div>
+          </div>
+        </aside>
+
+        <div class="auth-form-wrap">
+          <div class="auth-tabs" role="tablist" aria-label="Вход или регистрация">
+            <button class="auth-tab is-active" type="button" data-auth-tab="login" role="tab" aria-selected="true">Вход</button>
+            <button class="auth-tab" type="button" data-auth-tab="register" role="tab" aria-selected="false">Регистрация</button>
+          </div>
+
+          <form class="auth-form is-active" id="loginForm" novalidate>
+            <h1>Войти в аккаунт</h1>
+            <p class="form-sub">Введите данные аккаунта, чтобы продолжить.</p>
+            <div class="form-grid">
+              <div class="field span-2">
+                <label for="loginEmail">E-mail <span class="req">*</span></label>
+                <input id="loginEmail" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+              </div>
+              <div class="field span-2">
+                <label for="loginPassword">Пароль <span class="req">*</span></label>
+                <div class="password-wrap">
+                  <input id="loginPassword" type="password" name="password" autocomplete="current-password" placeholder="Не менее 8 символов" required>
+                  <button class="password-toggle" type="button" data-password-toggle="loginPassword" aria-label="Показать пароль" aria-pressed="false"><span data-icon="eye"></span></button>
+                </div>
+              </div>
+            </div>
+            <div class="form-error" id="loginError" style="display:none;margin-top:14px"></div>
+            <button class="btn btn-primary btn-lg btn-block" type="submit" id="loginSubmit">Войти <span data-icon="arrow-right"></span></button>
+            <p class="auth-switch">Нет аккаунта? <button type="button" data-auth-switch="register">Зарегистрироваться</button></p>
+          </form>
+
+          <form class="auth-form" id="registerForm" novalidate>
+            <h1>Создать аккаунт</h1>
+            <p class="form-sub">Регистрация займёт меньше минуты.</p>
+            <div class="form-grid">
+              <div class="field"><label for="regSurname">Фамилия <span class="req">*</span></label><input id="regSurname" name="surname" autocomplete="family-name" required></div>
+              <div class="field"><label for="regName">Имя <span class="req">*</span></label><input id="regName" name="name" autocomplete="given-name" required></div>
+              <div class="field"><label for="regPatronymic">Отчество</label><input id="regPatronymic" name="patronymic" autocomplete="additional-name"></div>
+              <div class="field"><label for="regPhone">Телефон <span class="req">*</span></label><input id="regPhone" name="phone" type="tel" autocomplete="tel" placeholder="+375291234567" required></div>
+              <div class="field span-2"><label for="regEmail">E-mail <span class="req">*</span></label><input id="regEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+              <div class="field span-2"><label for="regAddress">Адрес доставки <span class="opt">необязательно</span></label><input id="regAddress" name="address" autocomplete="street-address" placeholder="Город, улица, дом, квартира"></div>
+              <div class="field">
+                <label for="regPassword">Пароль <span class="req">*</span></label>
+                <div class="password-wrap">
+                  <input id="regPassword" name="password" type="password" autocomplete="new-password" placeholder="Не менее 8 символов" required>
+                  <button class="password-toggle" type="button" data-password-toggle="regPassword" aria-label="Показать пароль" aria-pressed="false"><span data-icon="eye"></span></button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="regPassword2">Повтор пароля <span class="req">*</span></label>
+                <div class="password-wrap">
+                  <input id="regPassword2" name="password2" type="password" autocomplete="new-password" required>
+                  <button class="password-toggle" type="button" data-password-toggle="regPassword2" aria-label="Показать пароль" aria-pressed="false"><span data-icon="eye"></span></button>
+                </div>
+              </div>
+            </div>
+            <label class="checkbox-field" style="margin-top:16px">
+              <input type="checkbox" id="regConsent">
+              <span class="check-box" data-icon="check"></span>
+              <span>Согласен на обработку персональных данных и условия сайта.</span>
+            </label>
+            <div class="form-error" id="registerError" style="display:none;margin-top:14px"></div>
+            <button class="btn btn-primary btn-lg btn-block" type="submit" id="registerSubmit">Зарегистрироваться <span data-icon="arrow-right"></span></button>
+            <p class="auth-switch">Уже есть аккаунт? <button type="button" data-auth-switch="login">Войти</button></p>
+          </form>
+        </div>
+      </div>
+    </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data-products.js"></script>
+  <script src="js/data-content.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/page-auth.js"></script>
+</body>
+</html>

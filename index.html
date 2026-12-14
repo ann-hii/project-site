@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <script>document.documentElement.classList.add('js-reveal');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Крыніца Палесся — Пинская фабрика художественных изделий</title>
+  <meta name="description" content="РУПП «Пинская фабрика художественных изделий «Крыніца Палесся» — картины, строчевышитые и тканые изделия, сувенирные куклы, сценические костюмы и изделия под заказ с 1946 года.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="display-1">Традиции Полесья — <em>в каждой детали</em></h1>
+          <p class="lead">Картины, строчевышитые и тканые изделия, сувенирные куклы, сценические костюмы и подарки ручной работы. Сохраняем и развиваем народные художественные промыслы с 1946 года.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="catalog.html">Перейти в каталог <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline btn-lg" href="custom-order.html">Индивидуальный заказ</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><strong>80</strong><span>лет традиций</span></div>
+            <div class="hero-stat"><strong>9</strong><span>направлений изделий</span></div>
+            <div class="hero-stat"><strong>1946</strong><span>год основания</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-ring"></div>
+          <div class="hero-main-card"><img data-hero-img="hero-kartina" src="assets/images/prod-kartina-2.jpg" alt="Художественное изделие фабрики"></div>
+          <div class="hero-float card-1">
+            <img data-hero-img="hero-kukla" src="assets/images/prod-kukla-18.jpg" alt="">
+            <div><div class="hf-title">Сувенирные куклы</div><div class="hf-meta">Народный характер и ручная работа</div></div>
+          </div>
+          <div class="hero-float card-2">
+            <img data-hero-img="hero-tkan" src="assets/images/prod-rushnik-tkany.jpg" alt="">
+            <div><div class="hf-title">Тканые изделия</div><div class="hf-meta">Рушники, комплекты, дорожки</div></div>
+          </div>
+          <div class="hero-float card-3">
+            <img data-hero-img="hero-hand" src="assets/images/history-2.jpg" alt="">
+            <div><div class="hf-title">Ручная работа</div><div class="hf-meta">Натуральные материалы и традиционные узоры</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Преимущества фабрики">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" data-icon="leaf"></span>
+          <div><div class="trust-title">Натуральные материалы</div><div class="trust-sub">Лён, хлопок, текстиль, дерево</div></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" data-icon="scissors"></span>
+          <div><div class="trust-title">Ручная работа</div><div class="trust-sub">Ткачество, вышивка, роспись</div></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" data-icon="shield"></span>
+          <div><div class="trust-title">Опыт с 1946 года</div><div class="trust-sub">Сохранение народных промыслов</div></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" data-icon="sparkles"></span>
+          <div><div class="trust-title">Изделия под заказ</div><div class="trust-sub">По эскизам и индивидуальным пожеланиям</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Направления</span>
+            <h2 class="display-2">Категории изделий</h2>
+            <p>Выберите направление — от художественных картин и текстиля до сувениров и сценических костюмов.</p>
+          </div>
+          <a class="section-link" href="catalog.html">Весь каталог <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="cat-grid" id="homeCategories"></div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Выбор покупателей</span>
+            <h2 class="display-2">Популярные изделия</h2>
+            <p>Изделия, которые чаще всего выбирают для дома, подарков и особых событий.</p>
+          </div>
+          <a class="section-link" href="catalog.html?sort=popular">Смотреть все <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="products-grid" id="homeProducts"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="custom-banner">
+          <div class="cb-copy">
+            <span class="eyebrow" style="color:var(--gold-300)">По вашим пожеланиям</span>
+            <h2 class="display-2">Индивидуальный заказ</h2>
+            <p>Изготовим изделие по эскизу или описанию: подберём материалы, размеры, цвета и оформление. Работаем с частными и корпоративными заказами.</p>
+            <div class="hero-actions">
+              <a class="btn btn-gold btn-lg" href="custom-order.html">Оформить заявку</a>
+              <a class="btn btn-outline btn-lg" href="contacts.html">Связаться с нами</a>
+            </div>
+          </div>
+          <div class="custom-steps">
+            <div class="custom-step"><span class="num">1</span><div><strong>Опишите идею</strong><span>Тип изделия, назначение и пожелания</span></div></div>
+            <div class="custom-step"><span class="num">2</span><div><strong>Согласуем детали</strong><span>Материалы, размеры, сроки и стоимость</span></div></div>
+            <div class="custom-step"><span class="num">3</span><div><strong>Изготовим изделие</strong><span>С учётом традиций и ваших требований</span></div></div>
+            <div class="custom-step"><span class="num">4</span><div><strong>Получите заказ</strong><span>Самовывоз или доставка</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Почему мы</span>
+            <h2 class="display-2">Фабрика с историей и характером</h2>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-icon" data-icon="leaf"></div>
+            <h3>Природные материалы</h3>
+            <p>Используем лён, хлопок, качественный текстиль и традиционные материалы, приятные в быту.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" data-icon="scissors"></div>
+            <h3>Народные техники</h3>
+            <p>Ткачество, строчевая вышивка, роспись и пошив — ремёсла, передаваемые из поколения в поколение.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" data-icon="gift"></div>
+            <h3>Для дома и подарка</h3>
+            <p>Изделия украсят интерьер, станут памятным подарком или частью праздничного образа.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" data-icon="file"></div>
+            <h3>Сотрудничество</h3>
+            <p>Работаем с частными клиентами и организациями, выполняем специальные и корпоративные заказы.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-grid">
+        <div class="about-art">
+          <div class="main-img"><img src="assets/images/hero-top1.png" alt="Изделия фабрики Крыніца Палесся"></div>
+          <div class="since"><strong>1946</strong><span>год основания</span></div>
+        </div>
+        <div>
+          <span class="eyebrow">О фабрике</span>
+          <h2 class="display-2 mt-1">Пинск, Полесье, живая традиция</h2>
+          <p class="lead mt-2">РУПП «Пинская фабрика художественных изделий «Крыніца Палесся» — производитель художественных изделий, сохраняющий традиции народного творчества и предлагающий широкий ассортимент продукции собственного производства.</p>
+          <ul class="about-list">
+            <li><span data-icon="check-circle"></span><span>Картины и панно, строчевышитые и тканые изделия, сувенирные куклы и подарки.</span></li>
+            <li><span data-icon="check-circle"></span><span>Сценические костюмы, одежда, спецодежда, комплекты постельного белья и специальные изделия.</span></li>
+            <li><span data-icon="check-circle"></span><span>Индивидуальные заказы для частных клиентов, организаций и мероприятий.</span></li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="about.html">Подробнее о фабрике</a>
+            <a class="btn btn-ghost" href="contacts.html">Контакты</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Жизнь фабрики</span>
+            <h2 class="display-2">Новости и события</h2>
+          </div>
+          <a class="section-link" href="news.html">Все новости <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="news-grid" id="homeNews"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data-products.js"></script>
+  <script src="js/data-content.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/page-home.js"></script>
+</body>
+</html>

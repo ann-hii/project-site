@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <script>document.documentElement.classList.add('js-reveal');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новости — Крыніца Палесся</title>
+  <meta name="description" content="Новости и события РУПП «Пинская фабрика художественных изделий «Крыніца Палесся».">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/commerce.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="news">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span class="sep">/</span><span class="current">Новости</span>
+      </nav>
+    </div>
+
+    <section class="section page-intro">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Жизнь фабрики</span>
+            <h1 class="display-1">Новости и события</h1>
+            <p class="lead">Обновления ассортимента, участие в мероприятиях, новости производства и полезная информация для покупателей и партнёров.</p>
+          </div>
+        </div>
+        <div class="news-page-grid" id="newsList"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <div class="article-modal" id="articleModal" aria-hidden="true">
+    <div class="article-overlay" data-close-article></div>
+    <div class="article-dialog" role="dialog" aria-modal="true" aria-labelledby="articleTitle">
+      <button class="article-close" type="button" data-close-article aria-label="Закрыть"><span data-icon="close"></span></button>
+      <div class="ad-img"><img id="articleImage" src="" alt=""></div>
+      <div class="ad-body">
+        <div class="ad-date" id="articleDate"></div>
+        <h2 id="articleTitle"></h2>
+        <div class="ad-text" id="articleBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data-products.js"></script>
+  <script src="js/data-content.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/page-news.js"></script>
+</body>
+</html>

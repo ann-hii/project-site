@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <script>document.documentElement.classList.add('js-reveal');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Крыніца Палесся</title>
+  <meta name="description" content="Контакты РУПП «Пинская фабрика художественных изделий «Крыніца Палесся»: адрес, телефоны, электронная почта, режим работы и форма обратной связи.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/commerce.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="contacts">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span class="sep">/</span><span class="current">Контакты</span>
+      </nav>
+    </div>
+
+    <section class="section page-intro">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Мы на связи</span>
+            <h1 class="display-1">Контакты</h1>
+            <p class="lead">Свяжитесь с нами по вопросам ассортимента, сотрудничества, доставки и индивидуальных заказов.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-cards" id="contactCards"></div>
+            <div class="map-card" style="margin-top:16px">
+              <iframe id="contactMap" title="Расположение фабрики" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <div class="map-fallback">
+                <span>Если карта не загрузилась, откройте расположение в OpenStreetMap.</span>
+                <a class="btn btn-outline btn-sm" id="mapLink" href="#" target="_blank" rel="noopener">Открыть карту</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="form-card" id="contactForm" novalidate>
+            <span class="eyebrow">Обратная связь</span>
+            <h2 class="mt-1">Напишите нам</h2>
+            <p class="form-sub">Заполните форму — мы ответим в течение рабочего дня.</p>
+            <div class="form-grid">
+              <div class="field span-2">
+                <label for="contactName">Имя <span class="req">*</span></label>
+                <input type="text" id="contactName" name="name" maxlength="80" autocomplete="name" placeholder="Как к вам обращаться">
+                <p class="error" data-error-for="contactName"></p>
+              </div>
+              <div class="field">
+                <label for="contactEmail">E-mail <span class="req">*</span></label>
+                <input type="email" id="contactEmail" name="email" maxlength="120" autocomplete="email" placeholder="name@example.com">
+                <p class="error" data-error-for="contactEmail"></p>
+              </div>
+              <div class="field">
+                <label for="contactPhone">Телефон <span class="opt">необязательно</span></label>
+                <input type="tel" id="contactPhone" name="phone" maxlength="20" autocomplete="tel" placeholder="+375 29 123-45-67">
+                <p class="error" data-error-for="contactPhone"></p>
+              </div>
+              <div class="field span-2">
+                <label for="contactSubject">Тема <span class="req">*</span></label>
+                <select id="contactSubject" name="subject"></select>
+                <p class="error" data-error-for="contactSubject"></p>
+              </div>
+              <div class="field span-2">
+                <label for="contactMessage">Сообщение <span class="req">*</span></label>
+                <textarea id="contactMessage" name="message" rows="5" maxlength="1500" placeholder="Опишите ваш вопрос или пожелание"></textarea>
+                <span class="hint">До 1500 символов</span>
+                <p class="error" data-error-for="contactMessage"></p>
+              </div>
+              <label class="checkbox-field span-2">
+                <input type="checkbox" id="contactConsent" name="consent">
+                <span class="check-box" data-icon="check"></span>
+                <span>Согласен на обработку персональных данных для ответа на обращение.</span>
+              </label>
+              <p class="error span-2" data-error-for="contactConsent"></p>
+              <p class="form-error span-2" id="contactError" hidden></p>
+              <p class="form-success span-2" id="contactSuccess" hidden>Спасибо! Сообщение отправлено. Мы свяжемся с вами в ближайшее рабочее время.</p>
+            </div>
+            <button class="btn btn-primary" type="submit" style="margin-top:20px">Отправить сообщение</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="section-head">
+          <div class="head-text">
+            <span class="eyebrow">Для партнёров</span>
+            <h2 class="display-2">Сотрудничество и специальные заказы</h2>
+            <p>Рассматриваем оптовые, корпоративные и индивидуальные запросы. Поможем подобрать изделия, согласовать материалы, тираж и сроки.</p>
+          </div>
+          <a class="btn btn-outline" href="custom-order.html">Оставить заявку</a>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card"><div class="feature-icon" data-icon="gift"></div><h3>Корпоративные подарки</h3><p>Сувениры и изделия с учётом повода, стиля и бюджета.</p></div>
+          <div class="feature-card"><div class="feature-icon" data-icon="edit"></div><h3>Индивидуальный дизайн</h3><p>Работаем по эскизам, образцам и пожеланиям заказчика.</p></div>
+          <div class="feature-card"><div class="feature-icon" data-icon="file"></div><h3>Специальные изделия</h3><p>Изготовление продукции к мероприятиям, датам и проектам.</p></div>
+          <div class="feature-card"><div class="feature-icon" data-icon="truck"></div><h3>Удобное получение</h3><p>Обсудим самовывоз, доставку и способы оформления заказа.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data-products.js"></script>
+  <script src="js/data-content.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/page-contacts.js"></script>
+</body>
+</html>

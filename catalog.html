@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Крыніца Палесся</title>
+  <meta name="description" content="Каталог изделий РУПП «Пинская фабрика художественных изделий «Крыніца Палесся»: картины, строчевышитые и тканые изделия, сувениры, куклы, костюмы и многое другое.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/commerce.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="catalog">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span class="sep">/</span><span class="current" id="crumbCurrent">Каталог</span>
+      </nav>
+      <div class="page-head">
+        <span class="eyebrow">Ассортимент</span>
+        <h1 class="display-1" id="catalogTitle">Каталог изделий</h1>
+        <p id="catalogSubtitle">Художественные изделия фабрики «Крыніца Палесся»: от традиционного текстиля и вышивки до сувениров, картин и изделий под заказ.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="catalog-layout">
+        <aside class="filter-panel" id="filterPanel" aria-label="Фильтры каталога">
+          <div class="filter-head">
+            <h2>Фильтры</h2>
+            <div style="display:flex;gap:12px;align-items:center">
+              <button class="filter-reset" type="button" id="filterReset">Сбросить</button>
+              <button class="modal-close filter-close" type="button" id="filterClose" aria-label="Закрыть фильтры"><span data-icon="close"></span></button>
+            </div>
+          </div>
+          <form id="filterForm">
+            <div class="filter-group">
+              <button class="filter-title" type="button" data-collapse>Категория <span data-icon="chevron-down"></span></button>
+              <div class="filter-body" id="categoryFilters"></div>
+            </div>
+            <div class="filter-group" id="subcatGroup" hidden>
+              <button class="filter-title" type="button" data-collapse>Подкатегория <span data-icon="chevron-down"></span></button>
+              <div class="filter-body subcat-list" id="subcategoryFilters"></div>
+            </div>
+            <div class="filter-group">
+              <button class="filter-title" type="button" data-collapse>Материал <span data-icon="chevron-down"></span></button>
+              <div class="filter-body" id="materialFilters"></div>
+            </div>
+            <div class="filter-group">
+              <button class="filter-title" type="button" data-collapse>Цвет <span data-icon="chevron-down"></span></button>
+              <div class="filter-body">
+                <div class="color-row" id="colorFilters"></div>
+                <input type="hidden" name="color" id="colorValue">
+              </div>
+            </div>
+            <div class="filter-group">
+              <button class="filter-title" type="button" data-collapse>Цена, BYN <span data-icon="chevron-down"></span></button>
+              <div class="filter-body">
+                <div class="price-range">
+                  <input type="number" name="min" id="priceMin" min="0" step="1" placeholder="От" aria-label="Цена от">
+                  <input type="number" name="max" id="priceMax" min="0" step="1" placeholder="До" aria-label="Цена до">
+                </div>
+                <div class="filter-error" id="priceError">Минимальная цена не может быть больше максимальной.</div>
+                <button class="btn btn-outline btn-sm price-apply" type="submit" id="priceApply">Применить</button>
+              </div>
+            </div>
+            <div class="filter-group">
+              <button class="filter-title" type="button" data-collapse>Наличие <span data-icon="chevron-down"></span></button>
+              <div class="filter-body" id="availabilityFilters"></div>
+            </div>
+          </form>
+        </aside>
+        <div class="filter-backdrop" id="filterBackdrop"></div>
+
+        <div class="catalog-main">
+          <div class="catalog-toolbar">
+            <span class="toolbar-count" id="catalogCount">Загрузка…</span>
+            <button class="btn btn-outline btn-sm filter-mobile-toggle" type="button" id="filterToggle"><span data-icon="filter"></span>Фильтры</button>
+            <div class="select-wrap">
+              <label class="sr-only" for="sortSelect">Сортировка</label>
+              <select id="sortSelect">
+                <option value="popular">Сначала популярные</option>
+                <option value="new">Сначала новинки</option>
+                <option value="price-asc">Цена: по возрастанию</option>
+                <option value="price-desc">Цена: по убыванию</option>
+                <option value="name-asc">Название: от А до Я</option>
+                <option value="name-desc">Название: от Я до А</option>
+              </select>
+            </div>
+            <div class="select-wrap">
+              <label class="sr-only" for="perPageSelect">Товаров на странице</label>
+              <select id="perPageSelect">
+                <option value="12">12 товаров</option>
+                <option value="24">24 товара</option>
+                <option value="48">48 товаров</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="active-chips" id="activeChips"></div>
+          <div class="catalog-grid" id="catalogGrid"></div>
+          <div class="pagination" id="catalogPagination"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data-products.js"></script>
+  <script src="js/data-content.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/page-catalog.js"></script>
+</body>
+</html>

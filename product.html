@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Изделие — Крыніца Палесся</title>
+  <meta name="description" content="Карточка изделия фабрики «Крыніца Палесся»: описание, характеристики, фото и варианты заказа.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/commerce.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="product">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" id="productCrumbs" aria-label="Хлебные крошки"></nav>
+      <div class="product-page" id="productRoot">
+        <div class="empty-state"><div class="empty-icon" data-icon="box"></div><h3>Загрузка изделия…</h3></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Закрыть"><span data-icon="close"></span></button>
+    <button class="lightbox-prev" type="button" id="lightboxPrev" aria-label="Предыдущее изображение"><span data-icon="chevron-left"></span></button>
+    <div class="lightbox-img"><img id="lightboxImg" alt=""></div>
+    <button class="lightbox-next" type="button" id="lightboxNext" aria-label="Следующее изображение"><span data-icon="chevron-right"></span></button>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <script src="js/data-products.js"></script>
+  <script src="js/data-content.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/page-product.js"></script>
+</body>
+</html>
